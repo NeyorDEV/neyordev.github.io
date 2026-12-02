@@ -256,7 +256,7 @@ window.I18N_EN = {
  "Installateurs, versions portables, paquets npm et code source de tous mes projets.<br> Les fichiers viennent directement des releases GitHub, avec leur empreinte SHA-256.": "Installers, portable versions, npm packages and source code for all my projects.<br> The files come straight from the GitHub releases, with their SHA-256 fingerprint.",
  "<span class=\"led\"></span> Détection du système…": "<span class=\"led\"></span> Detecting your system…",
  "TÉLÉCHARGEMENTS <b id=\"n-dl\">—</b>": "DOWNLOADS <b id=\"n-dl\">—</b>",
- "DERNIÈRE <b id=\"n-last\">—</b>": "LATEST <b id=\"n-last\">—</b>",
+ "DERNIÈRE RELEASE <b id=\"n-last\">—</b>": "LATEST RELEASE <b id=\"n-last\">—</b>",
  "Bannière : projet d'origine <a href=\"https://github.com/Kay9Unit/Dragon-Mounts-Legacy\" target=\"_blank\" rel=\"noopener\">Dragon Mounts: Legacy</a> (Kay9Unit), licence GPL-3.0.": "Banner: original project <a href=\"https://github.com/Kay9Unit/Dragon-Mounts-Legacy\" target=\"_blank\" rel=\"noopener\">Dragon Mounts: Legacy</a> (Kay9Unit), GPL-3.0 licence.",
  "Mes exécutables ne sont pas toujours signés numériquement (les notes de J.A.R.V.I.S le précisent). Windows peut alors afficher « Windows a protégé votre ordinateur ». Après avoir vérifié l'empreinte, clique sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>.": "My executables are not always digitally signed (J.A.R.V.I.S's release notes say so). Windows may then show \"Windows protected your PC\". After checking the fingerprint, click <b>More info</b> then <b>Run anyway</b>.",
  "Lance <b>J.A.R.V.I.S</b> depuis le menu Démarrer ou le raccourci du bureau.": "Launch <b>J.A.R.V.I.S</b> from the Start menu or the desktop shortcut.",

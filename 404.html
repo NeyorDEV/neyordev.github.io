@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="CSS/style.css?v=3793f85a" />
     <link rel="stylesheet" href="CSS/ui.css?v=0ad33e33" />
     <link rel="stylesheet" href="CSS/home.css?v=75da7b65" />
-    <script src="JS/i18n-en.js?v=04b6db2a" defer></script>
+    <script src="JS/i18n-en.js?v=90903414" defer></script>
     <script src="JS/i18n.js?v=e0e6ab28" defer></script>
     <script src="JS/main.js?v=e83daba2" defer></script>
     <script src="JS/ui.js?v=e5c80d6a" defer></script>
@@ -35,7 +35,6 @@
       <nav class="menu" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="projets.html">Projets</a>
-        <a href="competences.html">Compétences</a>
         <a href="apropos.html">À propos</a>
         <a href="cv.html">CV</a>
         <a href="downloads.html">Téléchargements</a>
@@ -88,8 +87,8 @@
         document.getElementById("nf-path").textContent = path;
         document.getElementById("nf-err").textContent = tr("bash: cd: aucun fichier ou dossier de ce type");
         var last = path.split("/").filter(Boolean).pop() || "";
-        var pages = ["index.html", "projets.html", "competences.html", "apropos.html", "cv.html", "downloads.html"];
-        var old = { "presentation.html": "apropos.html", "caracteristiques.html": "apropos.html", "contact.html": "index.html#contact", "lirelasuite.html": "apropos.html", "projects.html": "projets.html", "download.html": "downloads.html", "skills.html": "competences.html", "about.html": "apropos.html" };
+        var pages = ["index.html", "projets.html", "apropos.html", "cv.html", "downloads.html"];
+        var old = { "presentation.html": "apropos.html", "caracteristiques.html": "apropos.html", "contact.html": "index.html#contact", "lirelasuite.html": "apropos.html", "projects.html": "projets.html", "download.html": "downloads.html", "skills.html": "apropos.html#competences", "competences.html": "apropos.html#competences", "about.html": "apropos.html" };
         function lev(a, b) {
           var d = [], i, j;
           for (i = 0; i <= a.length; i++) { d[i] = [i]; }

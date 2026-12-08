@@ -336,7 +336,7 @@
   const PAGES = [
     ["Accueil", "index.html", "home"],
     ["Projets", "projets.html", "projects github"],
-    ["Compétences", "competences.html", "skills stack technos"],
+    ["Compétences", "apropos.html#competences", "skills stack technos"],
     ["À propos", "apropos.html", "about parcours formation"],
     ["CV", "cv.html", "resume curriculum"],
     ["Téléchargements", "downloads.html", "download telecharger release installateur exe npm"],

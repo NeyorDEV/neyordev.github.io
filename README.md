@@ -5,7 +5,6 @@ Site statique (HTML, CSS, JavaScript) hébergé sur GitHub Pages.
 ## Pages
 - `index.html` : accueil interactive (réseau de particules, terminal)
 - `projets.html` : projets phares, radar GitHub et liste des dépôts (API GitHub)
-- `competences.html` : stack, projets récents et présentation courte
 - `apropos.html` : parcours, compétences en carrousel, centres d'intérêt animés
 - `cv.html` : CV imprimable (bouton « Télécharger en PDF » = impression navigateur)
 - `jarvis.html`, `rl-tracker-suite.html`, `rentpark.html`, `ghostmesh.html`, `modshift.html` : fiches projets

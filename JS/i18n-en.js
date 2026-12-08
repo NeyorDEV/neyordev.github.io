@@ -484,6 +484,7 @@ window.I18N_EN = {
  "Fork du mod Minecraft de Kay9Unit, porté de Forge 1.21 vers Fabric pour Minecraft 26.2, avec deux nouvelles races : Améthyste et Sculk.": "Fork of Kay9Unit's Minecraft mod, ported from Forge 1.21 to Fabric for Minecraft 26.2, with two new breeds: Amethyst and Sculk.",
  "mod Minecraft porté sur Fabric (Java)": "Minecraft mod ported to Fabric (Java)",
  "+{n} depuis ta dernière visite": "+{n} since your last visit",
+ "parcours, compétences et centres d'intérêt": "background, skills and interests",
  "noyau ............ chargé": "kernel ........... loaded",
  "réseau github.com/neyordev ... connecté": "network github.com/neyordev ... connected",
  "interface ........ prête": "interface ........ ready",

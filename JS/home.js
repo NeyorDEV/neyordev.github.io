@@ -171,8 +171,8 @@ document.addEventListener("repos", (e) => {
   const PAGES = {
     projets: "projets.html",
     projects: "projets.html",
-    competences: "competences.html",
-    skills: "competences.html",
+    competences: "apropos.html#competences",
+    skills: "apropos.html#competences",
     apropos: "apropos.html",
     about: "apropos.html",
     cv: "cv.html",
@@ -550,14 +550,13 @@ document.addEventListener("repos", (e) => {
     if (!page) return print(t("Page inconnue : {arg}. Essaie : projets, competences, apropos, cv, downloads.", { arg: arg || "(vide)" }), "err");
     go(page);
   }, () => ["projets", "competences", "apropos", "cv", "downloads", "accueil"]);
-  def("ls", t("liste les pages"), "ls", () => print("projets/  competences/  apropos/  cv/  downloads/  contact"));
+  def("ls", t("liste les pages"), "ls", () => print("projets/  apropos/  cv/  downloads/  contact"));
   def("tree", t("plan du site"), "tree", () => {
     print(".");
     const files = [
       ["index.html", t("accueil")],
       ["projets.html", t("projets et dépôts GitHub")],
-      ["competences.html", t("technos")],
-      ["apropos.html", t("parcours et centres d'intérêt")],
+      ["apropos.html", t("parcours, compétences et centres d'intérêt")],
       ["cv.html", t("CV imprimable")],
       ["downloads.html", t("téléchargements")],
     ];

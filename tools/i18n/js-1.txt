@@ -218,3 +218,4 @@ Node.js / npm ||| =
 GitHub Actions (CI/CD) ||| =
 +{n} depuis ta dernière visite ||| +{n} since your last visit
 ({when}) ||| =
+parcours, compétences et centres d'intérêt ||| background, skills and interests

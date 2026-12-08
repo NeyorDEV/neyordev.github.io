@@ -163,9 +163,7 @@ PHP, Ruby, Rust ||| =
 TypeScript, JavaScript ||| =
 Shell, HTML / CSS, SQL ||| =
 Symfony, Angular, Vue.js ||| =
-Blazor, .NET, JavaFX ||| =
 Tauri, Fabric, Three.js ||| =
-Jetpack Compose ||| =
 PostgreSQL, MySQL, MongoDB ||| =
 Docker, Gradle, Node.js / npm ||| =
 GitHub Actions (CI/CD) ||| =
@@ -281,3 +279,32 @@ Choisis le style, puis télécharge le CV au format PDF (A4, une page). ||| Pick
 C, C++, C#, WLangage ||| =
 WinDev, WebDev ||| =
 États & Requêtes ||| Reports & Queries
+Jetpack Compose ||| =
+Blazor, .NET / MAUI, JavaFX ||| =
+Jetpack Compose, Spring Boot ||| =
+Spring Boot ||| =
+.NET MAUI ||| =
+SQL ||| =
+WLangage ||| =
+Symfony ||| =
+Blazor ||| =
+.NET ||| =
+Fabric ||| =
+Three.js ||| =
+WinDev ||| =
+WebDev ||| =
+MySQL ||| =
+Gradle ||| =
+Node.js / npm ||| =
+GitHub Actions (CI/CD) ||| =
+États & Requêtes ||| Reports & Queries
+Français : langue maternelle ||| French: native
+Anglais : B2 / C1 (Cambridge) ||| English: B2 / C1 (Cambridge)
+Les compétences de Mylan PERRIER : langages, frameworks, outils et langues. ||| Mylan PERRIER's skills: languages, frameworks, tools and spoken languages.
+Qui est Mylan PERRIER : parcours et centres d'intérêt. ||| Who is Mylan PERRIER: background and interests.
+Voir les projets → ||| See the projects →
+Voir le CV → ||| See the CV →
+02 — Hors du code ||| 02 — Beyond code
+Français · natif ||| French · native
+Anglais · B2 / C1 ||| English · B2 / C1
+Certifié Cambridge ||| Cambridge certified

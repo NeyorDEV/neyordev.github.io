@@ -316,3 +316,7 @@ Jetpack Compose, WinDev, WebDev ||| =
 Slim ||| =
 Spring ||| =
 Micronaut ||| =
+1 sur 4 ||| 1 of 4
+2 sur 4 ||| 2 of 4
+3 sur 4 ||| 3 of 4
+4 sur 4 ||| 4 of 4

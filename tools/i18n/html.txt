@@ -308,3 +308,11 @@ Voir le CV → ||| See the CV →
 Français · natif ||| French · native
 Anglais · B2 / C1 ||| English · B2 / C1
 Certifié Cambridge ||| Cambridge certified
+Symfony, Slim, Angular, Vue.js ||| =
+Spring, Spring Boot, Micronaut ||| =
+Blazor, .NET / MAUI, JavaFX ||| =
+Tauri, Fabric, Three.js ||| =
+Jetpack Compose, WinDev, WebDev ||| =
+Slim ||| =
+Spring ||| =
+Micronaut ||| =

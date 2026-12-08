@@ -306,8 +306,6 @@ Voir les projets → ||| See the projects →
 Voir le CV → ||| See the CV →
 02 — Hors du code ||| 02 — Beyond code
 Français · natif ||| French · native
-Anglais · B2 / C1 ||| English · B2 / C1
-Certifié Cambridge ||| Cambridge certified
 Symfony, Slim, Angular, Vue.js ||| =
 Spring, Spring Boot, Micronaut ||| =
 Blazor, .NET / MAUI, JavaFX ||| =
@@ -321,3 +319,4 @@ Micronaut ||| =
 3 sur 4 ||| 3 of 4
 4 sur 4 ||| 4 of 4
 Compétences → À propos ||| Skills → About
+Anglais · B2 / C1 (Cambridge) ||| English · B2 / C1 (Cambridge)

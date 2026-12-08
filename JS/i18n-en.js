@@ -291,6 +291,7 @@ window.I18N_EN = {
  "2 sur 4": "2 of 4",
  "3 sur 4": "3 of 4",
  "4 sur 4": "4 of 4",
+ "Compétences → À propos": "Skills → About",
  "(copie impossible : sélectionne-le)": "(copy failed: select it manually)",
  "(copié dans le presse-papiers)": "(copied to clipboard)",
  "Activer les animations": "Turn animations on",

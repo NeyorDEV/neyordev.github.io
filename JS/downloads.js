@@ -206,7 +206,14 @@
       url: a.browser_download_url,
     })),
   });
+  /* Fichiers techniques des mises à jour intégrées aux applis : utiles aux applis, pas aux visiteurs. */
+  const TECHNICAL = /^latest\.json(\.sig)?$/i;
   async function loadData() {
+    const r = await loadDataRaw();
+    Object.values(r.data).forEach((list) => list.forEach((rel) => (rel.assets = rel.assets.filter((a) => !TECHNICAL.test(a.name)))));
+    return r;
+  }
+  async function loadDataRaw() {
     const d = await ghData();
     const fromData = d && d.releases ? { data: Object.fromEntries(REPOS.map((r) => [r, d.releases[r] || []])), live: true, at: d.generatedAt } : null;
     /* GitHub retarde souvent la mise à jour planifiée (2 à 4 fois par jour au lieu de toutes les heures) :

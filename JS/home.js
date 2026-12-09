@@ -313,7 +313,9 @@ document.addEventListener("repos", (e) => {
     if (relPromise) return relPromise;
     relPromise = (async () => {
       const d = await ghData();
-      if (d && d.releases) return { data: Object.fromEntries(REL_REPOS.map((r) => [r, d.releases[r] || []])), live: true };
+      const fromData = d && d.releases ? { data: Object.fromEntries(REL_REPOS.map((r) => [r, d.releases[r] || []])), live: true } : null;
+      /* données de plus d'une heure : une release peut manquer, on demande l'API en direct (voir downloads.js) */
+      if (fromData && Date.now() - Date.parse(d.generatedAt) < 3600000) return fromData;
       for (const key of ["dl-cache", "dl-home"]) {
         try {
           const c = JSON.parse(sessionStorage.getItem(key) || "null");
@@ -334,6 +336,7 @@ document.addEventListener("repos", (e) => {
         } catch {}
         return { data, live: true };
       } catch {
+        if (fromData) return fromData;
         const snap = await loadSnapshot();
         const data = Object.fromEntries(REL_REPOS.map((r) => [r, (snap && snap.releases && snap.releases[r]) || []]));
         return { data, live: false, at: snap && snap.generatedAt };

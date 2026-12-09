@@ -208,8 +208,10 @@
   });
   async function loadData() {
     const d = await ghData();
-    if (d && d.releases)
-      return { data: Object.fromEntries(REPOS.map((r) => [r, d.releases[r] || []])), live: true, at: d.generatedAt };
+    const fromData = d && d.releases ? { data: Object.fromEntries(REPOS.map((r) => [r, d.releases[r] || []])), live: true, at: d.generatedAt } : null;
+    /* GitHub retarde souvent la mise à jour planifiée (2 à 4 fois par jour au lieu de toutes les heures) :
+       des données de plus d'une heure peuvent manquer une release, on demande alors l'API en direct. */
+    if (fromData && Date.now() - Date.parse(d.generatedAt) < 3600000) return fromData;
     try {
       const c = JSON.parse(sessionStorage.getItem("dl-cache") || "null");
       if (c && Date.now() - c.t < 600000) return { data: c.data, live: true };
@@ -229,6 +231,7 @@
       } catch {}
       return { data, live: true };
     } catch {
+      if (fromData) return fromData;
       const snap = window.DL_SNAPSHOT;
       return {
         data: Object.fromEntries(REPOS.map((r) => [r, (snap && snap.releases && snap.releases[r]) || []])),

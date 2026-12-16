@@ -877,6 +877,8 @@ window.I18N_EN = {
  "Comment le mettre à jour ?": "How do I update it?",
  "Depuis l'application : « Mettre à jour maintenant » télécharge, vérifie et installe la nouvelle version, puis relance J.A.R.V.I.S.": "From the app: \"Update now\" downloads, checks and installs the new version, then restarts J.A.R.V.I.S.",
  "J.A.R.V.I.S, mon assistant vocal personnel pour Windows : voix, biométrie, interface 3D, domotique, agents autonomes, création de documents et de pièces 3D, en français ou en anglais.": "J.A.R.V.I.S, my personal voice assistant for Windows: voice, biometrics, 3D interface, smart home, autonomous agents, document and 3D part creation, in French or English.",
+ "Démonstration vidéo de J.A.R.V.I.S": "J.A.R.V.I.S video demo",
+ "Démonstration en vidéo (1 min 15, sans son).": "Video demo (1 min 15, no sound).",
  "Statistiques de session et radar de lobby pour Rocket League, dans une seule application : suivi du MMR, détection de smurfs, overlays transparents et OBS.": "Session stats and pre-match lobby radar for Rocket League in one app: MMR tracking, smurf detection, transparent overlays and OBS.",
  "Statistiques de session et radar de lobby pour Rocket League.": "Session stats and lobby radar for Rocket League.",
  "Statistiques de session et radar de lobby pour Rocket League (Rust, Tauri).": "Session stats and lobby radar for Rocket League (Rust, Tauri).",

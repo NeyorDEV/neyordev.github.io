@@ -1552,7 +1552,8 @@ html.i18n-wait body {
   overflow: hidden;
   background: var(--card);
 }
-.doc-shot img {
+.doc-shot img,
+.doc-shot video {
   display: block;
   width: 100%;
   height: auto;

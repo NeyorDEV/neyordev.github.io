@@ -84,7 +84,14 @@
   const found = collect(root);
   const keys = new Set([...found.texts, ...found.units, ...found.attrs].map((x) => x[x.length - 1]));
   root.lang = lang;
-  if (lang === "en") apply(found);
+  if (lang === "en") {
+    apply(found);
+    // Médias propres à une langue : data-src-en / data-poster-en remplacent src / poster.
+    for (const el of root.querySelectorAll("[data-src-en], [data-poster-en]")) {
+      if (el.dataset.posterEn) el.poster = el.dataset.posterEn;
+      if (el.dataset.srcEn) el.src = el.dataset.srcEn;
+    }
+  }
   root.classList.remove("i18n-wait");
 
   const setLang = (l) => {

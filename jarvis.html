@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="J.A.R.V.I.S, mon assistant vocal personnel : reconnaissance vocale, biométrie, interface 3D, domotique et IA, en français ou en anglais." />
+    <meta name="description" content="J.A.R.V.I.S, mon assistant vocal personnel pour Windows : voix, biométrie, interface 3D, domotique, agents autonomes, création de documents et de pièces 3D, en français ou en anglais." />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#000000" />
     <link rel="canonical" href="https://neyordev.github.io/jarvis.html" />
@@ -11,7 +11,7 @@
     <link rel="alternate icon" href="favicon.ico" sizes="any" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="J.A.R.V.I.S, fiche projet — neyor" />
-    <meta property="og:description" content="J.A.R.V.I.S, mon assistant vocal personnel : reconnaissance vocale, biométrie, interface 3D, domotique et IA, en français ou en anglais." />
+    <meta property="og:description" content="J.A.R.V.I.S, mon assistant vocal personnel pour Windows : voix, biométrie, interface 3D, domotique, agents autonomes, création de documents et de pièces 3D, en français ou en anglais." />
     <meta property="og:url" content="https://neyordev.github.io/jarvis.html" />
     <meta property="og:image" content="https://neyordev.github.io/images/og/jarvis.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -25,7 +25,7 @@
     <script>(function(d){d.classList.add("js");var L="fr";try{L=localStorage.getItem("lang")||((navigator.language||"fr").slice(0,2)==="fr"?"fr":"en")}catch(e){}if(L==="en")d.classList.add("i18n-wait");try{if(localStorage.getItem("calm")==="1")d.classList.add("calm");else if(sessionStorage.getItem("wipe")==="1")d.classList.add("wipe");else if(!sessionStorage.getItem("boot"))d.classList.add("boot")}catch(e){}})(document.documentElement)</script>
     <link rel="stylesheet" href="CSS/style.css?v=3793f85a" />
     <link rel="stylesheet" href="CSS/ui.css?v=0ad33e33" />
-    <script src="JS/i18n-en.js?v=e3cf9469" defer></script>
+    <script src="JS/i18n-en.js?v=b180ce36" defer></script>
     <script src="JS/i18n.js?v=e0e6ab28" defer></script>
     <script src="JS/main.js?v=e83daba2" defer></script>
     <script src="JS/ui.js?v=e5c80d6a" defer></script>
@@ -50,82 +50,280 @@
       <section class="pagehead">
         <div class="hero-fx" aria-hidden="true"><i></i><i></i></div>
         <div class="wrap">
-          <p class="eyebrow rise">Fiche projet</p>
+          <p class="eyebrow rise">Fiche projet · Assistant vocal</p>
           <h1 data-split>J.A.R.V.I.S</h1>
-          <p class="lede rise">Un assistant vocal personnel qui tourne sur ta machine : reconnaissance vocale, biométrie, interface 3D et domotique, en français ou en anglais.</p>
+          <p class="lede rise">Un assistant vocal personnel qui tourne sur ton PC. Il écoute, reconnaît ta voix, répond avec l'IA et agit : maison connectée, applications, fichiers, documents, modèles 3D, en français ou en anglais.</p>
+          <ul class="chips jv-badges rise"><li>Windows</li><li>Français / English</li><li>Libre (GPL-3.0)</li><li>Gratuit</li><li>Mode hors ligne avec Ollama</li></ul>
           <div class="cta rise">
             <a class="btn primary" href="downloads.html#dl-jarvis">Télécharger J.A.R.V.I.S</a>
             <a class="btn" href="https://github.com/neyordev/J.A.R.V.I.S" target="_blank" rel="noopener">Voir le code ↗</a>
+            <a class="btn" href="https://github.com/NeyorDEV/J.A.R.V.I.S/blob/main/docs/fr/INDEX.md" target="_blank" rel="noopener">Documentation ↗</a>
           </div>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="wrap doc">
-          <header class="head reveal">
-            <p class="eyebrow">01 — Principe</p>
-            <h2>Ce que fait J.A.R.V.I.S</h2>
-          </header>
-          <p class="doc-text reveal">J.A.R.V.I.S écoute en continu, reconnaît son nom puis exécute la commande : répondre avec une IA, piloter la maison, contrôler le PC ou générer des documents. Le backend Python dialogue par WebSocket avec une interface 3D écrite en TypeScript et Three.js.</p>
-          <p class="doc-note reveal">Il peut aussi fonctionner entièrement hors ligne avec un modèle local (Ollama).</p>
-          <figure class="doc-shot reveal">
-            <img src="images/projects/jarvis.webp" alt="L&#x27;interface au repos : le cylindre holographique, l&#x27;horloge et la barre de commande." loading="lazy" decoding="async" />
-            <figcaption>L'interface au repos : le cylindre holographique, l'horloge et la barre de commande.</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="block alt">
-        <div class="wrap doc">
-          <header class="head reveal">
-            <p class="eyebrow">02 — Fonctionnalités</p>
-            <h2>Ce qu'il sait faire</h2>
-          </header>
-          <div class="doc-cards" data-stagger>
-            <article class="doc-card reveal"><h3>Voix</h3><p>Mot d'éveil « Jarvis », transcription locale sur le GPU (faster-whisper) avec repli sur Groq puis Google, réponses vocales qu'on peut interrompre.</p></article>
-            <article class="doc-card reveal"><h3>Plusieurs IA</h3><p>Gemini en principal, bascule automatique vers Groq, Claude, Mistral, Grok ou Ollama en local selon la disponibilité.</p></article>
-            <article class="doc-card reveal"><h3>Biométrie vocale</h3><p>Reconnaît qui parle grâce à son empreinte vocale (CAM++, sherpa-onnx) et adapte les droits : invité ou utilisateur authentifié.</p></article>
-            <article class="doc-card reveal"><h3>Interface 3D</h3><p>HUD Three.js autour d'un cylindre holographique : widgets, panneaux, palette de 272 commandes (Ctrl+K) et mode réalité augmentée (MediaPipe).</p></article>
-            <article class="doc-card reveal"><h3>Domotique et PC</h3><p>Home Assistant (lumières, prises, températures), Spotify, Deezer, télévision, applications, fichiers et volume.</p></article>
-            <article class="doc-card reveal"><h3>Génération de contenu</h3><p>Images (FLUX.1), documents Word, PowerPoint, Excel et PDF, agent de navigation web et essaim d'agents qui construit des sites.</p></article>
-            <article class="doc-card reveal"><h3>Mémoire</h3><p>Faits mémorisés durablement et mémoire vectorielle (ChromaDB) des conversations passées.</p></article>
-            <article class="doc-card reveal"><h3>Sécurité</h3><p>Coffre chiffré déverrouillable à la voix, confirmation obligatoire avant toute action destructrice, compétences générées exécutées en bac à sable.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="block">
-        <div class="wrap doc">
-          <header class="head reveal">
-            <p class="eyebrow">03 — Technique</p>
-            <h2>Sous le capot</h2>
-          </header>
-          <dl class="doc-list reveal">
-            <div><dt>Backend</dt><dd>Python 3, asyncio et serveur WebSocket.</dd></div>
-            <div><dt>IA</dt><dd>Gemini, Groq, Claude, Mistral, Grok, et Ollama pour le mode 100 % hors ligne.</dd></div>
-            <div><dt>Voix</dt><dd>Silero VAD, faster-whisper, Groq Whisper, edge-tts et sherpa-onnx.</dd></div>
-            <div><dt>Interface</dt><dd>TypeScript, Three.js et Vite, avec une traduction français / anglais intégrée.</dd></div>
-            <div><dt>Données</dt><dd>ChromaDB pour la mémoire vectorielle, fichiers JSON pour la configuration et les alarmes.</dd></div>
-            <div><dt>Qualité</dt><dd>Tests pytest, ruff, TypeScript strict et ESLint, intégration continue avec GitHub Actions.</dd></div>
+          <dl class="stats rise">
+            <div><dt>Lignes de code</dt><dd>90 000</dd></div>
+            <div><dt>Tests automatisés</dt><dd>1 232</dd></div>
+            <div><dt>Phrases dans la palette</dt><dd>434</dd></div>
+            <div><dt>Modules de commandes</dt><dd>65</dd></div>
+            <div><dt>Moteurs d'IA</dt><dd>6</dd></div>
           </dl>
         </div>
       </section>
 
-      <section class="block alt">
+      <nav class="jv-nav" aria-label="Sommaire de la page">
+        <div class="wrap">
+          <a href="#apercu">Aperçu</a>
+          <a href="#fonctions">Fonctionnalités</a>
+          <a href="#exemples">Exemples</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#securite">Sécurité</a>
+          <a href="#installation">Installation</a>
+          <a href="#versions">Versions</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+
+      <section class="block" id="apercu">
         <div class="wrap doc">
           <header class="head reveal">
-            <p class="eyebrow">04 — Démarrage</p>
-            <h2>Premiers pas</h2>
+            <p class="eyebrow">01 — Aperçu</p>
+            <h2>Un assistant qui agit, pas seulement qui répond</h2>
+          </header>
+          <figure class="doc-shot reveal">
+            <img src="images/projects/jarvis.webp" alt="L&#x27;interface au repos : le cylindre holographique, l&#x27;horloge et la barre de commande." loading="lazy" decoding="async" />
+            <figcaption>L'interface au repos : le cylindre holographique, l'horloge et la barre de commande. Menus, widgets et panneaux sortent du cylindre à la voix.</figcaption>
+          </figure>
+          <div class="doc-cards jv-pillars" data-stagger>
+            <article class="doc-card reveal"><span class="jv-num">01</span><h3>Il écoute</h3><p>Écoute permanente, mot d'éveil « Jarvis », transcription locale sur le GPU avec deux secours en ligne. On peut l'interrompre à tout moment.</p></article>
+            <article class="doc-card reveal"><span class="jv-num">02</span><h3>Il comprend</h3><p>65 modules reconnaissent les commandes connues tout de suite ; le reste part vers l'IA, qui choisit l'action dans une liste fermée.</p></article>
+            <article class="doc-card reveal"><span class="jv-num">03</span><h3>Il agit</h3><p>Il pilote la maison et le PC, crée des documents, des images et des pièces 3D, et demande toujours avant une action qui engage.</p></article>
+          </div>
+          <p class="doc-note reveal">Projet personnel commencé en mai 2026 : plus de 200 commits et 11 versions publiées, avec un installateur Windows et la mise à jour en un clic depuis l'application.</p>
+        </div>
+      </section>
+
+      <section class="block alt" id="fonctions">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">02 — Fonctionnalités</p>
+            <h2>Tout ce qu'il sait faire</h2>
+          </header>
+          <div class="doc-cards jv-groups" data-stagger>
+            <article class="doc-card reveal">
+              <h3>Voix et IA</h3>
+              <ul>
+                <li>Reconnaissance vocale en trois paliers : faster-whisper sur le GPU, puis Groq, puis Google.</li>
+                <li>Gemini en principal, bascule automatique vers Groq, Claude, Mistral, Grok ou Ollama en local.</li>
+                <li>Voix interruptible : « stop », « silence », ou le mot d'éveil.</li>
+                <li>Français et anglais à chaud : « passe en anglais ».</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Biométrie et mémoire</h3>
+              <ul>
+                <li>Reconnaît qui parle à son empreinte vocale (CAM++, sherpa-onnx).</li>
+                <li>Droits adaptés : invité ou utilisateur reconnu.</li>
+                <li>Mémoire vivante : graphe local des personnes, sujets, projets et lieux.</li>
+                <li>« Que sais-tu sur X », « oublie tout sur X ».</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Interface 3D</h3>
+              <ul>
+                <li>HUD Three.js autour d'un cylindre holographique.</li>
+                <li>Widgets calendrier, météo et musique appelés à la voix.</li>
+                <li>Palette de commandes (Ctrl+K) de 434 phrases d'exemple.</li>
+                <li>Réalité augmentée : glisser-déposer à la main (MediaPipe).</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Maison et PC</h3>
+              <ul>
+                <li>Home Assistant : lumières, prises, températures, alarmes.</li>
+                <li>Maison 3D créée en la décrivant, reliée aux vraies lampes.</li>
+                <li>Applications, fichiers, volume, veille et arrêt du PC.</li>
+                <li>Spotify, Deezer, télévision, jeux Steam, Discord.</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Agents autonomes</h3>
+              <ul>
+                <li>Agent PC : fichiers, fenêtres, scripts, avec UI Automation et la vision.</li>
+                <li>Agent web : il navigue et remplit des pages avec Playwright.</li>
+                <li>Oui ou non demandé avant tout bouton qui engage.</li>
+                <li>Arrêt d'urgence au clavier : Ctrl+Alt+Fin.</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Création</h3>
+              <ul>
+                <li>Images (FLUX.1) et documents Word, PowerPoint, Excel et PDF.</li>
+                <li>Studio de création : un agent développeur qui écrit et teste des projets complets.</li>
+                <li>Atelier 3D : une pièce paramétrique décrite à la voix, exportée en STL.</li>
+                <li>Vidéo, avec le prix annoncé avant chaque génération.</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Vue de Dieu</h3>
+              <ul>
+                <li>Globe 3D en direct : avions, bateaux, satellites, séismes.</li>
+                <li>Données ouvertes françaises : carburants, bornes de recharge, crues, radars.</li>
+                <li>Parkings avec places libres en direct.</li>
+                <li>Recherche à la voix sur le globe.</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Au quotidien</h3>
+              <ul>
+                <li>Briefing du matin en une phrase : « ma journée ».</li>
+                <li>Alarmes, minuteurs, routines et macros vocales.</li>
+                <li>Listes de courses et de tâches, recettes adaptées au nombre de convives.</li>
+                <li>Notes de réunion, suivi des colis et des factures.</li>
+              </ul>
+            </article>
+            <article class="doc-card reveal">
+              <h3>Téléphone et suggestions</h3>
+              <ul>
+                <li>Application installable sur le téléphone, comme second écran.</li>
+                <li>Accès hors de la maison par Tailscale ou Remote Control, chiffré.</li>
+                <li>Cartes « Fais-le / Ignorer » : rendez-vous, colis, habitudes.</li>
+                <li>Notifications Windows et Telegram.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="exemples">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">03 — Exemples</p>
+            <h2>Tu dis, il fait</h2>
+          </header>
+          <div class="jv-say" data-stagger>
+            <div class="jv-say-item reveal"><p class="jv-q">« Jarvis, ma journée. »</p><p>Date, météo, agenda, tâches, alarmes et mails non lus, en une phrase.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Allume la lumière du salon. »</p><p>La commande part vers Home Assistant ; la maison 3D montre le nouvel état.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Regarde mon écran. »</p><p>Il entoure et légende ce qui compte dans la fenêtre.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Montre-moi comment changer mon fond d'écran. »</p><p>Guide pas à pas qui montre où cliquer, sans jamais cliquer lui-même.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Modélise-moi un support de téléphone. »</p><p>Il demande les cotes qui manquent, affiche la pièce dans le cylindre et l'exporte en STL.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Trouve-moi un parking ouvert à Saint-Étienne. »</p><p>La Vue de Dieu s'ouvre sur les parkings et leurs places libres.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« C'est quoi cette musique ? »</p><p>Il écoute quelques secondes et donne le titre et l'artiste.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Éteins le PC dans 5 minutes. »</p><p>Confirmation demandée, action journalisée, et « annule l'arrêt » pour revenir en arrière.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Que sais-tu sur mon projet ? »</p><p>Il répond avec sa mémoire vivante, et oublie tout sur demande.</p></div>
+            <div class="jv-say-item reveal"><p class="jv-q">« Passe en anglais. »</p><p>Reconnaissance, voix, réponses et interface passent en anglais.</p></div>
+          </div>
+          <p class="doc-note reveal">La liste complète est dans le guide des commandes vocales du dépôt.</p>
+        </div>
+      </section>
+
+      <section class="block alt" id="architecture">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">04 — Architecture</p>
+            <h2>Le trajet d'une commande</h2>
+          </header>
+          <ol class="jv-flow" data-stagger>
+            <li class="reveal"><b>Micro</b><span>Silero VAD repère la parole</span></li>
+            <li class="reveal"><b>Transcription</b><span>faster-whisper, puis Groq, puis Google</span></li>
+            <li class="reveal"><b>Mot d'éveil</b><span>« Jarvis » repéré dans le texte</span></li>
+            <li class="reveal"><b>Routeur</b><span>65 modules, puis l'IA en secours</span></li>
+            <li class="reveal"><b>Action</b><span>Domotique, PC, agents, création</span></li>
+            <li class="reveal"><b>Réponse</b><span>Voix edge-tts et HUD par WebSocket</span></li>
+          </ol>
+          <dl class="doc-list reveal">
+            <div><dt>Backend</dt><dd>Python 3.12, asyncio et serveur WebSocket.</dd></div>
+            <div><dt>IA</dt><dd>Gemini, Groq, Claude, Mistral, Grok, et Ollama pour le mode 100 % hors ligne.</dd></div>
+            <div><dt>Voix</dt><dd>Silero VAD, faster-whisper, Groq Whisper, edge-tts et sherpa-onnx.</dd></div>
+            <div><dt>Automatisation</dt><dd>Playwright, UI Automation, Docker, trimesh et MediaPipe.</dd></div>
+            <div><dt>Interface</dt><dd>TypeScript, Three.js et Vite, avec une traduction français / anglais intégrée.</dd></div>
+            <div><dt>Données</dt><dd>ChromaDB, SQLite et fichiers JSON, tout reste sur le PC.</dd></div>
+          </dl>
+          <h3 class="doc-sub reveal">Qualité</h3>
+          <div class="doc-cards" data-stagger>
+            <article class="doc-card reveal"><h3>1 232 tests</h3><p>Suite pytest qui échoue si un test touche aux vraies données de l'utilisateur.</p></article>
+            <article class="doc-card reveal"><h3>Banc de routage</h3><p>Les 427 phrases de la palette passent dans la vraie chaîne de commandes à chaque test.</p></article>
+            <article class="doc-card reveal"><h3>Intégration continue</h3><p>GitHub Actions : ruff, TypeScript strict, ESLint, recherche de secrets et audit des dépendances.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="securite">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">05 — Sécurité et vie privée</p>
+            <h2>Puissant, mais sous contrôle</h2>
+          </header>
+          <div class="doc-cards" data-stagger>
+            <article class="doc-card reveal"><h3>Coffre chiffré</h3><p>AES-256 avec PBKDF2, déverrouillable à la voix ; le mot de passe n'est jamais stocké en clair.</p></article>
+            <article class="doc-card reveal"><h3>Confirmation</h3><p>Désinstaller, supprimer, vider le coffre, payer ou envoyer : il demande toujours avant.</p></article>
+            <article class="doc-card reveal"><h3>Mode invité</h3><p>Une voix inconnue n'a pas accès aux actions sensibles.</p></article>
+            <article class="doc-card reveal"><h3>Annulation et journal</h3><p>Les dernières actions s'annulent ; un journal d'audit chaîné garde la trace de tout.</p></article>
+            <article class="doc-card reveal"><h3>Secrets masqués</h3><p>Mots de passe et clés sont masqués avant d'être envoyés à un modèle d'IA.</p></article>
+            <article class="doc-card reveal"><h3>Mises à jour vérifiées</h3><p>L'installateur téléchargé est refusé si son empreinte SHA-256 ne correspond pas à celle de GitHub.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block alt" id="installation">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">06 — Installation</p>
+            <h2>Prêt en quelques minutes</h2>
           </header>
           <ol class="doc-steps">
-            <li class="reveal"><p>Télécharger l'installateur sur la page Téléchargements et le lancer : il n'a pas besoin des droits administrateur.</p></li>
-            <li class="reveal"><p>Au premier lancement, un assistant demande ton nom et une clé d'IA (Gemini est gratuite), vérifie le micro et enregistre ton empreinte vocale.</p></li>
+            <li class="reveal"><p>Télécharger l'installateur sur la page Téléchargements et le lancer. Il n'a pas besoin des droits administrateur et installe Python 3.12 s'il manque.</p></li>
+            <li class="reveal"><p>Au premier lancement, un assistant en 5 étapes demande ton prénom et une clé d'IA (Gemini est gratuite), vérifie le micro et enregistre ton empreinte vocale.</p></li>
             <li class="reveal"><p>Dire « Jarvis » suivi de la commande.</p></li>
-            <li class="reveal"><p>Ou lancer depuis les sources (Python 3.12+ et Node.js 18+)</p><pre><code>git clone https://github.com/NeyorDEV/J.A.R.V.I.S.git
+            <li class="reveal"><p>Les mises à jour se font ensuite depuis l'application, en un clic : clés, réglages, mémoire et empreintes vocales sont gardés.</p></li>
+          </ol>
+          <p class="doc-note reveal">L'installateur n'est pas encore signé : Windows SmartScreen peut afficher un avertissement. Choisir « Informations complémentaires » puis « Exécuter quand même ».</p>
+          <dl class="doc-list reveal">
+            <div><dt>Obligatoire</dt><dd>Windows, un micro et une clé Gemini gratuite.</dd></div>
+            <div><dt>Conseillé</dt><dd>Une clé Groq, en secours de la reconnaissance vocale et de Gemini.</dd></div>
+            <div><dt>Facultatif</dt><dd>Ollama pour le mode hors ligne, Home Assistant pour la maison, Docker pour le studio de création.</dd></div>
+          </dl>
+          <h3 class="doc-sub reveal">Depuis les sources</h3>
+          <p class="doc-text reveal">Python 3.12 (pas 3.13) et Node.js 20.19 ou plus récent.</p>
+          <pre class="reveal"><code>git clone https://github.com/NeyorDEV/J.A.R.V.I.S.git
 cd J.A.R.V.I.S
 install.bat
-start.bat</code></pre></li>
+start.bat</code></pre>
+        </div>
+      </section>
+
+      <section class="block" id="versions">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">07 — Versions</p>
+            <h2>Comment le projet a grandi</h2>
+          </header>
+          <ol class="timeline">
+            <li class="reveal"><span class="when">16 déc. 2026 · 12.2.0</span><h3>Atelier 3D, suggestions, vidéo et annulation</h3><p>Pièces 3D décrites à la voix ou scannées à la webcam, cartes proactives, arrêt d'urgence et annulation des dernières actions.</p></li>
+            <li class="reveal"><span class="when">9 déc. 2026 · 12.1.1</span><h3>Mise à jour en un clic</h3><p>Téléchargement, vérification SHA-256 et installation silencieuse depuis l'application.</p></li>
+            <li class="reveal"><span class="when">8 déc. 2026 · 12.1.0</span><h3>Guide à l'écran et recherche de documents</h3><p>« Regarde mon écran », guide pas à pas et agent PC plus autonome.</p></li>
+            <li class="reveal"><span class="when">2 déc. 2026 · 12.0.0</span><h3>Mémoire vivante et nouveau HUD</h3><p>Agent PC, studio de création, Remote Control et interface refaite.</p></li>
+            <li class="reveal"><span class="when">18 nov. 2026 · 11.0</span><h3>Réponses plus rapides</h3><p>Secours hors ligne plus léger et assistant de premier lancement en 5 étapes.</p></li>
+            <li class="reveal"><span class="when">2 nov. 2026 · 10.0.0</span><h3>Le cylindre et la recherche</h3><p>Menus rangés dans le cylindre holographique.</p></li>
+            <li class="reveal"><span class="when">22 oct. 2026 · 9.5</span><h3>Installateur Windows</h3><p>Installation sans console, Python et dépendances automatiques.</p></li>
+            <li class="reveal"><span class="when">Mai 2026</span><h3>Premier commit</h3><p>Le début du projet.</p></li>
           </ol>
+          <p class="more left reveal"><a class="btn" href="https://github.com/NeyorDEV/J.A.R.V.I.S/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Journal des modifications complet ↗</a></p>
+        </div>
+      </section>
+
+      <section class="block alt" id="faq">
+        <div class="wrap doc">
+          <header class="head reveal">
+            <p class="eyebrow">08 — Questions</p>
+            <h2>Questions fréquentes</h2>
+          </header>
+          <div class="doc-faq reveal">
+            <details><summary>Est-ce gratuit ?</summary><p>Oui. Le logiciel est libre (GPL-3.0) et gratuit. Seules quelques options passent par des services payants, comme la génération de vidéo, et le prix est annoncé avant.</p></details>
+            <details><summary>Faut-il une carte graphique ?</summary><p>Non. La transcription locale est plus rapide avec une carte graphique ; quand elle n'est pas disponible, Groq puis Google prennent le relais.</p></details>
+            <details><summary>Est-ce qu'il marche sans internet ?</summary><p>Oui, avec un modèle local Ollama. Les fonctions qui dépendent d'un service en ligne, comme la météo ou la génération d'images, ne sont alors pas disponibles.</p></details>
+            <details><summary>Où vont mes données ?</summary><p>Mémoire, réglages, empreintes vocales et coffre restent sur le PC. Les phrases envoyées à une IA en ligne passent par son fournisseur, avec les secrets masqués avant l'envoi.</p></details>
+            <details><summary>Fonctionne-t-il sur Mac ou Linux ?</summary><p>Non, J.A.R.V.I.S est fait pour Windows : installateur, pilotage des fenêtres et agent PC en dépendent.</p></details>
+            <details><summary>Comment le mettre à jour ?</summary><p>Depuis l'application : « Mettre à jour maintenant » télécharge, vérifie et installe la nouvelle version, puis relance J.A.R.V.I.S.</p></details>
+          </div>
         </div>
       </section>
 

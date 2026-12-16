@@ -1562,3 +1562,133 @@ html.i18n-wait body {
   font-size: 0.8rem;
   color: var(--muted);
 }
+
+/* ---------- Fiche J.A.R.V.I.S ---------- */
+.jv-badges {
+  margin-top: 1.4rem;
+}
+html:has(.jv-nav) {
+  scroll-padding-top: 120px;
+}
+.jv-nav {
+  position: sticky;
+  top: 53px;
+  z-index: 5;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(8px);
+  border-block: 1px solid var(--line);
+}
+.jv-nav .wrap {
+  display: flex;
+  gap: 0.4rem;
+  padding-block: 0.6rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.jv-nav a {
+  flex: none;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+.jv-nav a:hover,
+.jv-nav a:focus-visible {
+  color: var(--ink);
+  border-color: var(--accent);
+}
+.jv-pillars {
+  margin-top: 2rem;
+}
+.jv-num {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+.jv-groups ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.jv-groups li + li {
+  margin-top: 0.35rem;
+}
+.jv-groups li::marker {
+  color: var(--accent);
+}
+.jv-say {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1rem;
+}
+.jv-say-item {
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--card);
+}
+.jv-say-item p {
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+.jv-say-item .jv-q {
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.9rem;
+}
+.jv-flow {
+  list-style: none;
+  margin: 0 0 2.5rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 1.6rem 1rem;
+}
+.jv-flow li {
+  position: relative;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.jv-flow li:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+}
+.jv-flow b {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+.jv-flow span {
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+@media (max-width: 600px) {
+  .jv-flow {
+    grid-template-columns: 1fr;
+  }
+  .jv-flow li:not(:last-child)::after {
+    content: "↓";
+    right: 50%;
+    top: auto;
+    bottom: -1.35rem;
+    transform: translateX(50%);
+  }
+}
+

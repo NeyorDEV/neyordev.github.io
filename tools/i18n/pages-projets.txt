@@ -115,3 +115,190 @@ Avec Docker seul, sans rien installer d'autre ||| With Docker only, nothing else
 Le site s'ouvre sur localhost:9990, l'administration Blazor sur localhost:5019 et l'API sur localhost:8880. ||| The website opens on localhost:9990, the Blazor admin on localhost:5019 and the API on localhost:8880.
 Lancer le projet ||| Run the project
 03 — Technique ||| 03 — Technical
+Fiche projet · Assistant vocal ||| Project page · Voice assistant
+Un assistant vocal personnel qui tourne sur ton PC. Il écoute, reconnaît ta voix, répond avec l'IA et agit : maison connectée, applications, fichiers, documents, modèles 3D, en français ou en anglais. ||| A personal voice assistant that runs on your PC. It listens, recognises your voice, answers with AI and takes action: smart home, apps, files, documents, 3D models, in French or English.
+Français / English ||| =
+Libre (GPL-3.0) ||| Open source (GPL-3.0)
+Gratuit ||| Free
+Mode hors ligne avec Ollama ||| Offline mode with Ollama
+Lignes de code ||| Lines of code
+Tests automatisés ||| Automated tests
+Phrases dans la palette ||| Phrases in the palette
+Modules de commandes ||| Command modules
+Moteurs d'IA ||| AI engines
+Sommaire de la page ||| Page contents
+Aperçu ||| Overview
+Exemples ||| Examples
+Installation ||| =
+Versions ||| =
+FAQ ||| =
+01 — Aperçu ||| 01 — Overview
+Un assistant qui agit, pas seulement qui répond ||| An assistant that acts, not just answers
+L'interface au repos : le cylindre holographique, l'horloge et la barre de commande. Menus, widgets et panneaux sortent du cylindre à la voix. ||| The interface at rest: the holographic cylinder, the clock and the command bar. Menus, widgets and panels come out of the cylinder by voice.
+Il écoute ||| It listens
+Écoute permanente, mot d'éveil « Jarvis », transcription locale sur le GPU avec deux secours en ligne. On peut l'interrompre à tout moment. ||| Always listening, "Jarvis" wake word, local transcription on the GPU with two online fallbacks. You can interrupt it at any time.
+Il comprend ||| It understands
+65 modules reconnaissent les commandes connues tout de suite ; le reste part vers l'IA, qui choisit l'action dans une liste fermée. ||| 65 modules recognise known commands instantly; anything else goes to the AI, which picks the action from a closed list.
+Il agit ||| It acts
+Il pilote la maison et le PC, crée des documents, des images et des pièces 3D, et demande toujours avant une action qui engage. ||| It controls the home and the PC, creates documents, images and 3D parts, and always asks before an action that commits you.
+Projet personnel commencé en mai 2026 : plus de 200 commits et 11 versions publiées, avec un installateur Windows et la mise à jour en un clic depuis l'application. ||| Personal project started in May 2026: more than 200 commits and 11 published versions, with a Windows installer and one-click updates from the app.
+Tout ce qu'il sait faire ||| Everything it can do
+Voix et IA ||| Voice and AI
+Reconnaissance vocale en trois paliers : faster-whisper sur le GPU, puis Groq, puis Google. ||| Three-tier speech recognition: faster-whisper on the GPU, then Groq, then Google.
+Gemini en principal, bascule automatique vers Groq, Claude, Mistral, Grok ou Ollama en local. ||| Gemini as the main model, with automatic fallback to Groq, Claude, Mistral, Grok or local Ollama.
+Voix interruptible : « stop », « silence », ou le mot d'éveil. ||| Interruptible voice: "stop", "silence", or the wake word.
+Français et anglais à chaud : « passe en anglais ». ||| French and English on the fly: "switch to English".
+Biométrie et mémoire ||| Biometrics and memory
+Reconnaît qui parle à son empreinte vocale (CAM++, sherpa-onnx). ||| Recognises who is speaking from their voiceprint (CAM++, sherpa-onnx).
+Droits adaptés : invité ou utilisateur reconnu. ||| Matching permissions: guest or recognised user.
+Mémoire vivante : graphe local des personnes, sujets, projets et lieux. ||| Living memory: a local graph of people, topics, projects and places.
+« Que sais-tu sur X », « oublie tout sur X ». ||| "What do you know about X", "forget everything about X".
+HUD Three.js autour d'un cylindre holographique. ||| Three.js HUD around a holographic cylinder.
+Widgets calendrier, météo et musique appelés à la voix. ||| Calendar, weather and music widgets called up by voice.
+Palette de commandes (Ctrl+K) de 434 phrases d'exemple. ||| Command palette (Ctrl+K) with 434 example phrases.
+Réalité augmentée : glisser-déposer à la main (MediaPipe). ||| Augmented reality: drag and drop with your hand (MediaPipe).
+Maison et PC ||| Home and PC
+Home Assistant : lumières, prises, températures, alarmes. ||| Home Assistant: lights, plugs, temperatures, alarms.
+Maison 3D créée en la décrivant, reliée aux vraies lampes. ||| A 3D home created by describing it, linked to the real lamps.
+Applications, fichiers, volume, veille et arrêt du PC. ||| Apps, files, volume, sleep and shutdown of the PC.
+Spotify, Deezer, télévision, jeux Steam, Discord. ||| Spotify, Deezer, TV, Steam games, Discord.
+Agents autonomes ||| Autonomous agents
+Agent PC : fichiers, fenêtres, scripts, avec UI Automation et la vision. ||| PC agent: files, windows, scripts, with UI Automation and vision.
+Agent web : il navigue et remplit des pages avec Playwright. ||| Web agent: it browses and fills in pages with Playwright.
+Oui ou non demandé avant tout bouton qui engage. ||| A yes or no is asked before any button that commits you.
+Arrêt d'urgence au clavier : Ctrl+Alt+Fin. ||| Emergency stop from the keyboard: Ctrl+Alt+End.
+Création ||| Creation
+Images (FLUX.1) et documents Word, PowerPoint, Excel et PDF. ||| Images (FLUX.1) and Word, PowerPoint, Excel and PDF documents.
+Studio de création : un agent développeur qui écrit et teste des projets complets. ||| Creation studio: a developer agent that writes and tests complete projects.
+Atelier 3D : une pièce paramétrique décrite à la voix, exportée en STL. ||| 3D workshop: a parametric part described by voice, exported as STL.
+Vidéo, avec le prix annoncé avant chaque génération. ||| Video, with the price announced before each generation.
+Vue de Dieu ||| God's Eye View
+Globe 3D en direct : avions, bateaux, satellites, séismes. ||| Live 3D globe: planes, ships, satellites, earthquakes.
+Données ouvertes françaises : carburants, bornes de recharge, crues, radars. ||| French open data: fuel prices, charging stations, floods, speed cameras.
+Parkings avec places libres en direct. ||| Car parks with live free spaces.
+Recherche à la voix sur le globe. ||| Voice search on the globe.
+Au quotidien ||| Everyday life
+Briefing du matin en une phrase : « ma journée ». ||| Morning briefing in one sentence: "my day".
+Alarmes, minuteurs, routines et macros vocales. ||| Alarms, timers, routines and voice macros.
+Listes de courses et de tâches, recettes adaptées au nombre de convives. ||| Shopping and to-do lists, recipes scaled to the number of guests.
+Notes de réunion, suivi des colis et des factures. ||| Meeting notes, parcel and invoice tracking.
+Téléphone et suggestions ||| Phone and suggestions
+Application installable sur le téléphone, comme second écran. ||| An app you can install on your phone, as a second screen.
+Accès hors de la maison par Tailscale ou Remote Control, chiffré. ||| Encrypted access away from home through Tailscale or Remote Control.
+Cartes « Fais-le / Ignorer » : rendez-vous, colis, habitudes. ||| "Do it / Ignore" cards: appointments, parcels, habits.
+Notifications Windows et Telegram. ||| Windows and Telegram notifications.
+03 — Exemples ||| 03 — Examples
+Tu dis, il fait ||| You say it, it does it
+« Jarvis, ma journée. » ||| "Jarvis, my day."
+Date, météo, agenda, tâches, alarmes et mails non lus, en une phrase. ||| Date, weather, calendar, tasks, alarms and unread emails, in one sentence.
+« Allume la lumière du salon. » ||| "Turn on the living room light."
+La commande part vers Home Assistant ; la maison 3D montre le nouvel état. ||| The command goes to Home Assistant; the 3D home shows the new state.
+« Regarde mon écran. » ||| "Look at my screen."
+Il entoure et légende ce qui compte dans la fenêtre. ||| It circles and labels what matters in the window.
+« Montre-moi comment changer mon fond d'écran. » ||| "Show me how to change my wallpaper."
+Guide pas à pas qui montre où cliquer, sans jamais cliquer lui-même. ||| A step-by-step guide that shows where to click, without ever clicking itself.
+« Modélise-moi un support de téléphone. » ||| "Model me a phone stand."
+Il demande les cotes qui manquent, affiche la pièce dans le cylindre et l'exporte en STL. ||| It asks for the missing dimensions, shows the part in the cylinder and exports it as STL.
+« Trouve-moi un parking ouvert à Saint-Étienne. » ||| "Find me an open car park in Saint-Étienne."
+La Vue de Dieu s'ouvre sur les parkings et leurs places libres. ||| God's Eye View opens on the car parks and their free spaces.
+« C'est quoi cette musique ? » ||| "What's this song?"
+Il écoute quelques secondes et donne le titre et l'artiste. ||| It listens for a few seconds and gives the title and the artist.
+« Éteins le PC dans 5 minutes. » ||| "Shut down the PC in 5 minutes."
+Confirmation demandée, action journalisée, et « annule l'arrêt » pour revenir en arrière. ||| Confirmation asked, action logged, and "cancel the shutdown" to go back.
+« Que sais-tu sur mon projet ? » ||| "What do you know about my project?"
+Il répond avec sa mémoire vivante, et oublie tout sur demande. ||| It answers from its living memory, and forgets everything on request.
+« Passe en anglais. » ||| "Switch to English."
+Reconnaissance, voix, réponses et interface passent en anglais. ||| Recognition, voice, answers and interface switch to English.
+La liste complète est dans le guide des commandes vocales du dépôt. ||| The full list is in the voice commands guide in the repository.
+04 — Architecture ||| =
+Le trajet d'une commande ||| The path of a command
+Micro ||| Microphone
+Silero VAD repère la parole ||| Silero VAD detects speech
+Transcription ||| =
+faster-whisper, puis Groq, puis Google ||| faster-whisper, then Groq, then Google
+Mot d'éveil ||| Wake word
+« Jarvis » repéré dans le texte ||| "Jarvis" spotted in the text
+Routeur ||| Router
+65 modules, puis l'IA en secours ||| 65 modules, then the AI as a fallback
+Domotique, PC, agents, création ||| Smart home, PC, agents, creation
+Réponse ||| Answer
+Voix edge-tts et HUD par WebSocket ||| edge-tts voice and HUD over WebSocket
+Python 3.12, asyncio et serveur WebSocket. ||| Python 3.12, asyncio and a WebSocket server.
+Automatisation ||| Automation
+Playwright, UI Automation, Docker, trimesh et MediaPipe. ||| Playwright, UI Automation, Docker, trimesh and MediaPipe.
+ChromaDB, SQLite et fichiers JSON, tout reste sur le PC. ||| ChromaDB, SQLite and JSON files, everything stays on the PC.
+1 232 tests ||| 1,232 tests
+Suite pytest qui échoue si un test touche aux vraies données de l'utilisateur. ||| A pytest suite that fails if a test touches the user's real data.
+Banc de routage ||| Routing bench
+Les 427 phrases de la palette passent dans la vraie chaîne de commandes à chaque test. ||| The 427 palette phrases go through the real command chain on every test run.
+Intégration continue ||| Continuous integration
+GitHub Actions : ruff, TypeScript strict, ESLint, recherche de secrets et audit des dépendances. ||| GitHub Actions: ruff, strict TypeScript, ESLint, secret scanning and dependency audit.
+05 — Sécurité et vie privée ||| 05 — Security and privacy
+Puissant, mais sous contrôle ||| Powerful, but under control
+Coffre chiffré ||| Encrypted vault
+AES-256 avec PBKDF2, déverrouillable à la voix ; le mot de passe n'est jamais stocké en clair. ||| AES-256 with PBKDF2, unlockable by voice; the password is never stored in plain text.
+Confirmation ||| =
+Désinstaller, supprimer, vider le coffre, payer ou envoyer : il demande toujours avant. ||| Uninstall, delete, empty the vault, pay or send: it always asks first.
+Mode invité ||| Guest mode
+Une voix inconnue n'a pas accès aux actions sensibles. ||| An unknown voice has no access to sensitive actions.
+Annulation et journal ||| Undo and log
+Les dernières actions s'annulent ; un journal d'audit chaîné garde la trace de tout. ||| The latest actions can be undone; a chained audit log keeps track of everything.
+Secrets masqués ||| Masked secrets
+Mots de passe et clés sont masqués avant d'être envoyés à un modèle d'IA. ||| Passwords and keys are masked before being sent to an AI model.
+Mises à jour vérifiées ||| Verified updates
+L'installateur téléchargé est refusé si son empreinte SHA-256 ne correspond pas à celle de GitHub. ||| The downloaded installer is rejected if its SHA-256 fingerprint does not match GitHub's.
+06 — Installation ||| =
+Prêt en quelques minutes ||| Ready in a few minutes
+Télécharger l'installateur sur la page Téléchargements et le lancer. Il n'a pas besoin des droits administrateur et installe Python 3.12 s'il manque. ||| Download the installer from the Downloads page and run it. It does not need administrator rights and installs Python 3.12 if it is missing.
+Au premier lancement, un assistant en 5 étapes demande ton prénom et une clé d'IA (Gemini est gratuite), vérifie le micro et enregistre ton empreinte vocale. ||| On first launch, a 5-step assistant asks for your first name and an AI key (Gemini is free), checks the microphone and records your voiceprint.
+Les mises à jour se font ensuite depuis l'application, en un clic : clés, réglages, mémoire et empreintes vocales sont gardés. ||| Updates then happen from the app, in one click: keys, settings, memory and voiceprints are kept.
+L'installateur n'est pas encore signé : Windows SmartScreen peut afficher un avertissement. Choisir « Informations complémentaires » puis « Exécuter quand même ». ||| The installer is not signed yet: Windows SmartScreen may show a warning. Choose "More info" then "Run anyway".
+Obligatoire ||| Required
+Windows, un micro et une clé Gemini gratuite. ||| Windows, a microphone and a free Gemini key.
+Conseillé ||| Recommended
+Une clé Groq, en secours de la reconnaissance vocale et de Gemini. ||| A Groq key, as a fallback for speech recognition and Gemini.
+Facultatif ||| Optional
+Ollama pour le mode hors ligne, Home Assistant pour la maison, Docker pour le studio de création. ||| Ollama for offline mode, Home Assistant for the home, Docker for the creation studio.
+Depuis les sources ||| From source
+Python 3.12 (pas 3.13) et Node.js 20.19 ou plus récent. ||| Python 3.12 (not 3.13) and Node.js 20.19 or later.
+07 — Versions ||| =
+Comment le projet a grandi ||| How the project grew
+16 déc. 2026 · 12.2.0 ||| 16 Dec 2026 · 12.2.0
+Atelier 3D, suggestions, vidéo et annulation ||| 3D workshop, suggestions, video and undo
+Pièces 3D décrites à la voix ou scannées à la webcam, cartes proactives, arrêt d'urgence et annulation des dernières actions. ||| 3D parts described by voice or scanned with the webcam, proactive cards, emergency stop and undo of the latest actions.
+9 déc. 2026 · 12.1.1 ||| 9 Dec 2026 · 12.1.1
+Mise à jour en un clic ||| One-click update
+Téléchargement, vérification SHA-256 et installation silencieuse depuis l'application. ||| Download, SHA-256 check and silent install from the app.
+8 déc. 2026 · 12.1.0 ||| 8 Dec 2026 · 12.1.0
+Guide à l'écran et recherche de documents ||| On-screen guide and document search
+« Regarde mon écran », guide pas à pas et agent PC plus autonome. ||| "Look at my screen", step-by-step guide and a more autonomous PC agent.
+2 déc. 2026 · 12.0.0 ||| 2 Dec 2026 · 12.0.0
+Mémoire vivante et nouveau HUD ||| Living memory and new HUD
+Agent PC, studio de création, Remote Control et interface refaite. ||| PC agent, creation studio, Remote Control and a redesigned interface.
+18 nov. 2026 · 11.0 ||| 18 Nov 2026 · 11.0
+Réponses plus rapides ||| Faster answers
+Secours hors ligne plus léger et assistant de premier lancement en 5 étapes. ||| A lighter offline fallback and a 5-step first-launch assistant.
+2 nov. 2026 · 10.0.0 ||| 2 Nov 2026 · 10.0.0
+Le cylindre et la recherche ||| The cylinder and search
+Menus rangés dans le cylindre holographique. ||| Menus tucked into the holographic cylinder.
+22 oct. 2026 · 9.5 ||| 22 Oct 2026 · 9.5
+Installateur Windows ||| Windows installer
+Installation sans console, Python et dépendances automatiques. ||| Install without a console, with Python and dependencies set up automatically.
+Mai 2026 ||| May 2026
+Premier commit ||| First commit
+Le début du projet. ||| The start of the project.
+Journal des modifications complet ↗ ||| Full changelog ↗
+08 — Questions ||| =
+Est-ce gratuit ? ||| Is it free?
+Oui. Le logiciel est libre (GPL-3.0) et gratuit. Seules quelques options passent par des services payants, comme la génération de vidéo, et le prix est annoncé avant. ||| Yes. The software is open source (GPL-3.0) and free. Only a few options use paid services, such as video generation, and the price is announced first.
+Faut-il une carte graphique ? ||| Do I need a graphics card?
+Non. La transcription locale est plus rapide avec une carte graphique ; quand elle n'est pas disponible, Groq puis Google prennent le relais. ||| No. Local transcription is faster with a graphics card; when it is not available, Groq then Google take over.
+Est-ce qu'il marche sans internet ? ||| Does it work without the internet?
+Oui, avec un modèle local Ollama. Les fonctions qui dépendent d'un service en ligne, comme la météo ou la génération d'images, ne sont alors pas disponibles. ||| Yes, with a local Ollama model. Features that rely on an online service, such as the weather or image generation, are then unavailable.
+Où vont mes données ? ||| Where does my data go?
+Mémoire, réglages, empreintes vocales et coffre restent sur le PC. Les phrases envoyées à une IA en ligne passent par son fournisseur, avec les secrets masqués avant l'envoi. ||| Memory, settings, voiceprints and the vault stay on the PC. Sentences sent to an online AI go through its provider, with secrets masked before sending.
+Fonctionne-t-il sur Mac ou Linux ? ||| Does it run on Mac or Linux?
+Non, J.A.R.V.I.S est fait pour Windows : installateur, pilotage des fenêtres et agent PC en dépendent. ||| No, J.A.R.V.I.S is built for Windows: the installer, window control and the PC agent depend on it.
+Comment le mettre à jour ? ||| How do I update it?
+Depuis l'application : « Mettre à jour maintenant » télécharge, vérifie et installe la nouvelle version, puis relance J.A.R.V.I.S. ||| From the app: "Update now" downloads, checks and installs the new version, then restarts J.A.R.V.I.S.
+J.A.R.V.I.S, mon assistant vocal personnel pour Windows : voix, biométrie, interface 3D, domotique, agents autonomes, création de documents et de pièces 3D, en français ou en anglais. ||| J.A.R.V.I.S, my personal voice assistant for Windows: voice, biometrics, 3D interface, smart home, autonomous agents, document and 3D part creation, in French or English.
